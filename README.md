@@ -90,7 +90,7 @@ For security concerns, follow the [HQ private reporting guide](https://github.co
 
 ## Stay connected
 
-[Website](https://www.geekprotocol.xyz/) · [X / @geekonkas](https://x.com/geekonkas) · [Telegram community](https://t.me/GEEKonKAScommunity) · [Project roadmap](https://www.geekprotocol.xyz/litepaper/#roadmap)
+[Website](https://www.geekprotocol.xyz/) · [X / @geekonkas](https://x.com/geekonkas) · [Telegram community](https://t.me/GEEKonKAScommunity) · [YouTube](https://www.youtube.com/@GeekProtocol-0110) · [Project roadmap](https://www.geekprotocol.xyz/litepaper/#roadmap)
 
 <p align="center">
   <strong>Level Up. Earn On. Geek Out.™</strong><br>
